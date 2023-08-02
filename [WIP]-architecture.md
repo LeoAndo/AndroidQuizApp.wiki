@@ -30,7 +30,7 @@ https://developer.android.com/topic/architecture<br>
   - 異常系は、シールドクラスで作成したカスタムExceptionをthrowさせる。シールドにしておくとUIレイヤー側でチェック漏れを防げる。
     - [link](https://github.com/LeoAndo/AndroidGithubSearch/pull/85)
   - [Threading](https://developer.android.com/topic/architecture/data-layer#threading)
-  - Repository or DataSourceには、Dispatchersに(IO Thread)を使う運用にするが、RoomやKtorなどのメジャーなライブラリには不要。詳しくは上記Threadingに詳しく書かれている
+  - Repository or DataSourceには、Dispatchersに(IO Thread)を使う運用にするが、RoomやKtorなどのメジャーなライブラリには不要。詳しくは上記Threadingに詳しく書かれていて、Roomで実験済み[PR](https://github.com/LeoAndo/AndroidQuizApp/pull/20)
 - Proguard / R8
   - Stableのライブラリを使わないと、本番リリース時に思わぬトラブルを招くので、alpha版のライブラリは極力使わない。
   - 以前、Navigationライブラリのalpha版利用時に痛い思いをした。https://github.com/LeoAndo/AndroidAppTemplate/issues/40#issue-925121453
